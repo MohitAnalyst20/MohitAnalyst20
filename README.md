@@ -33,29 +33,6 @@ I enjoy working with datasets, cleaning data, exploring trends, creating dashboa
 
 ---
 
-## 📂 Featured Projects
-
-### 1. Sales Data Analysis
-- Analyzed sales performance and business trends.
-- Identified top-performing products and regions.
-- Created visualizations to support business decisions.
-- Tools: Excel, SQL, Python, Power BI.
-
-### 2. E-commerce Data Analysis
-- Explored customer and product performance.
-- Performed data cleaning and exploratory analysis.
-- Developed interactive dashboards.
-- Tools: Python, Pandas, SQL, Power BI.
-
-### 3. Business Intelligence Dashboard
-- Designed interactive dashboards.
-- Created KPIs and business performance reports.
-- Used visual storytelling to communicate insights.
-- Tools: Power BI, DAX.
-
-*Project links will be added as I publish my work.*
-
----
 
 ## 📊 Currently Learning
 
@@ -67,11 +44,6 @@ I enjoy working with datasets, cleaning data, exploring trends, creating dashboa
 
 ---
 
-## 🤝 Connect With Me
-
-- **GitHub:** [Your GitHub Profile](https://github.com/YOUR_USERNAME)
-- **LinkedIn:** [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
-- **Email:** YOUR_EMAIL
 
 ---
 
